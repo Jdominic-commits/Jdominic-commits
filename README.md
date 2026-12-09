@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there, I'm Jian Dominic Delos Reyes! 👋
 
-<!--
-**Jdominic-commits/Jdominic-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+I am Jian Dominic Delos Reyes, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Education
+* **BS Information Technology**  
+  *New Era University* | 2021 – Present
+
+---
+
+### 📜 Certifications
+* [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://replace-with-your-certification-link.com)
+* [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://replace-with-your-certification-link.com)
+* [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://replace-with-your-certification-link.com)
+* [SQL and Relational Databases 101](https://replace-with-your-certification-link.com)
+
+---
+
+### 🛠️ Skill Sets
+* **Programming:** Java, JavaScript
+* **Databases:** IBM DB2 Cloud
+* **Tools & Technologies:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
+
+---
+
+### 📫 You may reach me at:
+* **LinkedIn:** [Jian Dominic Delos Reyes](https://www.linkedin.com/in/replace-with-your-profile)
+* **Email:** [jiandominic120@gmail.com](mailto:jiandominic120@gmail.com)
